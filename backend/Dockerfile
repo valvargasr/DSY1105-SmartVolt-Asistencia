@@ -29,7 +29,6 @@ USER smartvolt
 ENV DB_PATH=/data/smartvolt.db
 ENV SEED_DEMO=false
 
-VOLUME ["/data"]
 EXPOSE 8080
 
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
